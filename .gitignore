@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+out/
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Local databases and state
+*.db
+*.sqlite3
+
+# Reference screenshots (kept out of git)
+ref/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
